@@ -1,0 +1,142 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F0F4FF;
+    color: #243B65;
+}
+
+.login-container {
+    background-color: white;
+    width: 320px;
+    margin: 80px auto;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+h1 {
+    color: #24416D;
+}
+
+h2 {
+    color: #334155;
+}
+
+p {
+    color: #64748B;
+}
+
+label {
+    display: block;
+    text-align: left;
+    margin-top: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    box-sizing: border-box;
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+}
+
+button {
+    width: 100%;
+    background-color: #24416D;
+    color: white;
+    padding: 12px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.dashboard-card {
+    background-color: white;
+    width: 80%;
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.dashboard-card h3 {
+    color: #24416D;
+}
+
+.dashboard-card p {
+    color: #64748B;
+}
+
+
+
+
+
+
+
+
+
+/* Colourful Task Manager */
+
+body {
+    background: linear-gradient(135deg, #E0F2FE, #FCE7F3);
+}
+
+.dashboard-card {
+    background: white;
+    border-left: 6px solid #8B5CF6;
+    border-radius: 15px;
+    padding: 22px;
+    margin: 20px auto;
+    max-width: 500px;
+    box-shadow: 0 5px 15px rgba(80, 60, 150, 0.12);
+    text-align: left;
+}
+
+.dashboard-card:nth-of-type(1) {
+    border-left-color: #8B5CF6;
+}
+
+.dashboard-card:nth-of-type(2) {
+    border-left-color: #EC4899;
+}
+
+.dashboard-card:nth-of-type(3) {
+    border-left-color: #0EA5E9;
+}
+
+.dashboard-card:nth-of-type(4) {
+    border-left-color: #F59E0B;
+}
+
+.dashboard-card h3 {
+    color: #334155;
+}
+
+.dashboard-card p {
+    color: #64748B;
+}
+
+input[type="checkbox"] {
+    accent-color: #8B5CF6;
+    width: 18px;
+    height: 18px;
+}
